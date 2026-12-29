@@ -1,0 +1,222 @@
+{
+  "jobs": [
+    {
+      "description": "Schematic check (ERC)",
+      "id": "9192ea7b-58d7-5035-9774-5fee645771df",
+      "settings": {
+        "description": "Schematic check (ERC)",
+        "fail_on_error": true,
+        "format": "report",
+        "output_filename": "${PROJECTNAME}-${REVISION}-erc.rpt",
+        "severity": 32,
+        "units": "mm"
+      },
+      "type": "sch_erc"
+    },
+    {
+      "description": "Board check (DRC, schematic parity)",
+      "id": "be8505a8-a73e-5773-aea1-50a07e37182b",
+      "settings": {
+        "description": "Board check (DRC, schematic parity)",
+        "fail_on_error": true,
+        "format": "report",
+        "output_filename": "${PROJECTNAME}-${REVISION}-drc.rpt",
+        "parity": true,
+        "refill_zones": false,
+        "report_all_track_errors": true,
+        "save_board": false,
+        "severity": 32,
+        "units": "mm",
+        "variant": ""
+      },
+      "type": "pcb_drc"
+    },
+    {
+      "description": "Schematic PDF",
+      "id": "0ba9bcd5-f7db-59e7-bdec-b3b6797ebd5a",
+      "settings": {
+        "black_and_white": false,
+        "color_theme": "",
+        "description": "Schematic PDF",
+        "drawing_sheet": "",
+        "format": "pdf",
+        "min_pen_width": 847,
+        "output_filename": "${PROJECTNAME}-${REVISION}-schematic.pdf",
+        "page_size": "auto",
+        "pdf_hierarchical_links": true,
+        "pdf_metadata": true,
+        "pdf_property_popups": true,
+        "plot_all": true,
+        "plot_drawing_sheet": true,
+        "sheet_path": "",
+        "show_hop_over": false,
+        "use_background_color": false,
+        "variant_name": "",
+        "variant_names": []
+      },
+      "type": "sch_export_plot_pdf"
+    },
+    {
+      "description": "BOM (CSV)",
+      "id": "12ff938a-182e-5534-8638-291f3360dda8",
+      "settings": {
+        "bom_format_preset_name": "",
+        "bom_preset_name": "",
+        "description": "BOM (CSV)",
+        "exclude_dnp": false,
+        "field_delimiter": ",",
+        "fields_group_by": [
+          "Value",
+          "Footprint",
+          "${DNP}"
+        ],
+        "fields_labels": [
+          "Reference",
+          "Qty",
+          "Value",
+          "MPN",
+          "Manufacturer",
+          "Footprint",
+          "DNP"
+        ],
+        "fields_ordered": [
+          "Reference",
+          "${QUANTITY}",
+          "Value",
+          "MPN",
+          "Manufacturer",
+          "Footprint",
+          "${DNP}"
+        ],
+        "filter_scope": "reference",
+        "filter_string": "",
+        "group_symbols": true,
+        "include_byte_order_mark": false,
+        "keep_line_breaks": false,
+        "keep_tabs": false,
+        "output_filename": "${PROJECTNAME}-${REVISION}-bom.csv",
+        "ref_delimiter": ",",
+        "ref_range_delimiter": "",
+        "sort_asc": true,
+        "sort_field": "Reference",
+        "string_delimiter": "\"",
+        "variant_names": []
+      },
+      "type": "sch_export_bom"
+    },
+    {
+      "description": "Interactive BOM (HTML)",
+      "id": "faa8da9e-277f-529c-85f6-dbd3c3051011",
+      "settings": {
+        "command": "/bin/sh \"${KIPRJMOD}/tools/ibom.sh\" \"${KIPRJMOD}/${PROJECTNAME}.kicad_pcb\" \"${JOBSET_OUTPUT_WORK_PATH}\"",
+        "description": "Interactive BOM (HTML)",
+        "ignore_exit_code": false,
+        "output_filename": "",
+        "record_output": false
+      },
+      "type": "special_execute"
+    },
+    {
+      "description": "Gerbers",
+      "id": "accbb932-d5c5-5063-aa08-74e2a328c2b7",
+      "settings": {
+        "all_copper_layers": false,
+        "black_and_white": true,
+        "check_zones": true,
+        "create_gerber_job_file": true,
+        "crossout_dnp_footprints_on_fab_layers": true,
+        "description": "Gerbers",
+        "disable_aperture_macros": false,
+        "drawing_sheet": "",
+        "drill_shape": "none",
+        "hide_dnp_footprints_on_fab_layers": false,
+        "include_netlist_attributes": true,
+        "layers": [
+          "F.Cu",
+          "In1.Cu",
+          "In2.Cu",
+          "B.Cu",
+          "F.Paste",
+          "F.SilkS",
+          "B.SilkS",
+          "F.Mask",
+          "B.Mask",
+          "Edge.Cuts"
+        ],
+        "layers_to_include_on_all_layers": [],
+        "mirror": false,
+        "negative": false,
+        "output_filename": "",
+        "plot_drawing_sheet": false,
+        "plot_footprint_values": true,
+        "plot_pad_numbers": false,
+        "plot_ref_des": true,
+        "precision": 5,
+        "sketch_dnp_footprints_on_fab_layers": true,
+        "sketch_pads_on_fab_layers": false,
+        "subtract_solder_mask_from_silk": false,
+        "use_drill_origin": false,
+        "use_protel_file_extension": false,
+        "use_x2_format": true,
+        "variant": ""
+      },
+      "type": "pcb_export_gerbers"
+    },
+    {
+      "description": "Drill files",
+      "id": "897334f3-20b3-5a43-9bd7-b0c614a3858a",
+      "settings": {
+        "description": "Drill files",
+        "drill_origin": "abs",
+        "excellon.combine_pth_npth": false,
+        "excellon.minimal_header": false,
+        "excellon.mirror_y": false,
+        "excellon.oval_drill_route": false,
+        "format": "excellon",
+        "generate_map": false,
+        "generate_report": false,
+        "generate_tenting": false,
+        "gerber_precision": 5,
+        "map_format": "pdf",
+        "output_dir": "",
+        "report_filename": "",
+        "units": "mm",
+        "zero_format": "decimal"
+      },
+      "type": "pcb_export_drill"
+    }
+  ],
+  "meta": {
+    "version": 1
+  },
+  "outputs": [
+    {
+      "description": "PDF, BOM, iBOM and check reports",
+      "id": "e2a015b7-5c6e-56d8-9dc5-0dd63300efa4",
+      "only": [
+        "9192ea7b-58d7-5035-9774-5fee645771df",
+        "be8505a8-a73e-5773-aea1-50a07e37182b",
+        "0ba9bcd5-f7db-59e7-bdec-b3b6797ebd5a",
+        "12ff938a-182e-5534-8638-291f3360dda8",
+        "faa8da9e-277f-529c-85f6-dbd3c3051011"
+      ],
+      "settings": {
+        "output_path": "production"
+      },
+      "type": "folder"
+    },
+    {
+      "description": "Gerbers and drill files",
+      "id": "98ea2f18-a989-539e-8acd-01ec08a84e26",
+      "only": [
+        "accbb932-d5c5-5063-aa08-74e2a328c2b7",
+        "897334f3-20b3-5a43-9bd7-b0c614a3858a"
+      ],
+      "settings": {
+        "format": "zip",
+        "output_path": "production/${PROJECTNAME}-gerbers_${CURRENT_DATE}.zip"
+      },
+      "type": "archive"
+    }
+  ]
+}

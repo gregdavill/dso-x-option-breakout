@@ -1,0 +1,491 @@
+(kicad_wks
+	(version 20231118)
+	(generator "pl_editor")
+	(generator_version "11.0")
+	(setup
+		(textsize 1.5 1.5)
+		(linewidth 0)
+		(textlinewidth 0)
+		(left_margin 10)
+		(right_margin 10)
+		(top_margin 10)
+		(bottom_margin 10)
+	)
+	(rect
+		(name "rect1:Rect")
+		(start -5 -5 ltcorner)
+		(end -5.011 -4.9998)
+		(linewidth 0.35)
+	)
+	(rect
+		(name "rect2:Rect")
+		(start 0 0 ltcorner)
+		(end 0 0.0002)
+		(linewidth 0.7)
+	)
+	(line
+		(name "segm3:Line")
+		(start -1 94.5 ltcorner)
+		(end 0 95 ltcorner)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm5:Line")
+		(start 38.5 -5 ltcorner)
+		(end 38.5 0 ltcorner)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm6:Line")
+		(start 88.5 -5 ltcorner)
+		(end 88.5 0 ltcorner)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm7:Line")
+		(start 138.5 -5 ltcorner)
+		(end 138.5 0 ltcorner)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm8:Line")
+		(start 188.5 -5 ltcorner)
+		(end 188.5 0 ltcorner)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm9:Line")
+		(start 238.5 -5 ltcorner)
+		(end 238.5 0 ltcorner)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm10:Line")
+		(start 38.5 -4.9998 lbcorner)
+		(end 38.5 0.0002 lbcorner)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm11:Line")
+		(start 88.5 -4.9998 lbcorner)
+		(end 88.5 0.0002 lbcorner)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm12:Line")
+		(start 138.5 -4.9998 lbcorner)
+		(end 138.5 0.0002 lbcorner)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm13:Line")
+		(start 188.5 -4.9998 lbcorner)
+		(end 188.5 0.0002 lbcorner)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm14:Line")
+		(start 238.5 -4.9998 lbcorner)
+		(end 238.5 0.0002 lbcorner)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm15:Line")
+		(start -5 45 ltcorner)
+		(end 0 45 ltcorner)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm16:Line")
+		(start -5 95 ltcorner)
+		(end 0 95 ltcorner)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm17:Line")
+		(start -5 145 ltcorner)
+		(end 0 145 ltcorner)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm18:Line")
+		(start -5 45 rtcorner)
+		(end 0 45 rtcorner)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm19:Line")
+		(start -5 95 rtcorner)
+		(end 0 95 rtcorner)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm20:Line")
+		(start -5 145 rtcorner)
+		(end 0 145 rtcorner)
+		(linewidth 0.35)
+	)
+	(tbtext "1"
+		(name "text1:Text")
+		(pos 13.5 -2.5 ltcorner)
+		(font
+			(linewidth 0.2)
+			(size 3 3)
+		)
+		(justify center)
+	)
+	(tbtext "2"
+		(name "text2:Text")
+		(pos 63.5 -2.5 ltcorner)
+		(font
+			(linewidth 0.2)
+			(size 3 3)
+		)
+		(justify center)
+	)
+	(tbtext "3"
+		(name "text3:Text")
+		(pos 113.5 -2.5 ltcorner)
+		(font
+			(linewidth 0.2)
+			(size 3 3)
+		)
+		(justify center)
+	)
+	(tbtext "4"
+		(name "text4:Text")
+		(pos 163.5 -2.5 ltcorner)
+		(font
+			(linewidth 0.2)
+			(size 3 3)
+		)
+		(justify center)
+	)
+	(tbtext "5"
+		(name "text5:Text")
+		(pos 213.5 -2.5 ltcorner)
+		(font
+			(linewidth 0.2)
+			(size 3 3)
+		)
+		(justify center)
+	)
+	(tbtext "6"
+		(name "text6:Text")
+		(pos 263.5 -2.5 ltcorner)
+		(font
+			(linewidth 0.2)
+			(size 3 3)
+		)
+		(justify center)
+	)
+	(tbtext "A4"
+		(name "text11:Text")
+		(pos 263.627 -2.7538 lbcorner)
+		(font
+			(linewidth 0.2)
+			(size 3 3)
+		)
+		(justify center)
+	)
+	(tbtext "A"
+		(name "text7:Text")
+		(pos -2.5 20 rtcorner)
+		(font
+			(linewidth 0.2)
+			(size 3.5 3.5)
+		)
+		(justify center)
+	)
+	(tbtext "B"
+		(name "text8:Text")
+		(pos -2.5 70 rtcorner)
+		(font
+			(linewidth 0.2)
+			(size 3.5 3.5)
+		)
+		(justify center)
+	)
+	(tbtext "C"
+		(name "text9:Text")
+		(pos -2.5 120 rtcorner)
+		(font
+			(linewidth 0.2)
+			(size 3.5 3.5)
+		)
+		(justify center)
+	)
+	(tbtext "D"
+		(name "text10:Text")
+		(pos -2.5 170 rtcorner)
+		(font
+			(linewidth 0.2)
+			(size 3.5 3.5)
+		)
+		(justify center)
+	)
+	(polygon
+		(name "poly1:Poly")
+		(pos -10 -10 ltcorner)
+		(linewidth 0.35)
+		(pts
+			(xy 0 0) (xy 10 0) (xy 10 5) (xy 5 5) (xy 5 10) (xy 0 10) (xy 0 0)
+		)
+	)
+	(polygon
+		(name "poly2:Poly")
+		(pos -10 -9.9998 lbcorner)
+		(rotate 90)
+		(linewidth 0.35)
+		(pts
+			(xy 0 0) (xy 10 0) (xy 10 5) (xy 5 5) (xy 5 10) (xy 0 10) (xy 0 0)
+		)
+	)
+	(polygon
+		(name "poly3:Poly")
+		(pos -10 -10 rtcorner)
+		(rotate -90)
+		(linewidth 0.35)
+		(pts
+			(xy 0 0) (xy 10 0) (xy 10 5) (xy 5 5) (xy 5 10) (xy 0 10) (xy 0 0)
+		)
+	)
+	(polygon
+		(name "poly4:Poly")
+		(pos -10 -10)
+		(rotate 180)
+		(linewidth 0.35)
+		(pts
+			(xy 0 0) (xy 10 0) (xy 10 5) (xy 5 5) (xy 5 10) (xy 0 10) (xy 0 0)
+		)
+	)
+	(rect
+		(name "rect3:Rect")
+		(start 0 0.0002)
+		(end 116.989 18.0022)
+		(linewidth 0.5)
+	)
+	(line
+		(name "segm43:Line")
+		(start 0 8.7502)
+		(end 77 8.7502)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm48:Line")
+		(start 63.989 8.7522)
+		(end 64 0.0002)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm49:Line")
+		(start 17.989 8.7522)
+		(end 18 0.0002)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm50:Line")
+		(start 8.989 8.7522)
+		(end 9 0.0002)
+		(linewidth 0.35)
+	)
+	(tbtext "Rev."
+		(name "text48:Text")
+		(pos 76 6.5)
+		(font
+			(linewidth 0.12)
+			(size 1.5 1.5)
+		)
+	)
+	(tbtext "Date of issue"
+		(name "text49:Text")
+		(pos 63 6.5)
+		(font
+			(linewidth 0.12)
+			(size 1.5 1.5)
+		)
+	)
+	(tbtext "Lang."
+		(name "text50:Text")
+		(pos 16.69 6.5)
+		(font
+			(linewidth 0.12)
+			(size 1.5 1.5)
+		)
+	)
+	(tbtext "Sheet"
+		(name "text51:Text")
+		(pos 8.19 6.5)
+		(font
+			(linewidth 0.12)
+			(size 1.5 1.5)
+		)
+	)
+	(tbtext "${TITLE}"
+		(name "text54:Text")
+		(pos 75.75 14.7502)
+		(font
+			(linewidth 0.2)
+			(size 2.5 2.5)
+		)
+	)
+	(tbtext "${COMMENT1}"
+		(name "text56:Text")
+		(pos 75.5 11)
+		(font
+			(linewidth 0.12)
+			(size 1.5 1.5)
+		)
+	)
+	(tbtext "${REVISION}"
+		(name "text57:Text")
+		(pos 76 2.7502)
+		(font
+			(linewidth 0.2)
+			(size 2.1 2.1)
+		)
+	)
+	(tbtext "${ISSUE_DATE}"
+		(name "text58:Text")
+		(pos 63 2.7502)
+		(font
+			(linewidth 0.2)
+			(size 2.1 2.1)
+		)
+	)
+	(tbtext "${COMMENT4}"
+		(name "text59:Text")
+		(pos 16.75 2.7502)
+		(font
+			(linewidth 0.2)
+			(size 2.1 2.1)
+		)
+	)
+	(tbtext "${#}/${##}"
+		(name "text60:Text")
+		(pos 8 2.7502)
+		(font
+			(linewidth 0.2)
+			(size 1.6 2.1)
+		)
+	)
+	(line
+		(name "segm3:Line")
+		(start -1 95 ltcorner)
+		(end -1 94.5 ltcorner)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm3:Line")
+		(start -1 94.5 ltcorner)
+		(end -0.5 95 ltcorner)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm3:Line")
+		(start 139 -1 ltcorner)
+		(end 138.5 0 ltcorner)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm3:Line")
+		(start 138.5 -0.5 ltcorner)
+		(end 139 -1 ltcorner)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm3:Line")
+		(start 138.5 -1 ltcorner)
+		(end 139 -1 ltcorner)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm3:Line")
+		(start -1.011 95.5 rtcorner)
+		(end 0 95 rtcorner)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm3:Line")
+		(start -1.011 95 rtcorner)
+		(end -1.011 95.5 rtcorner)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm3:Line")
+		(start -1.011 95.5 rtcorner)
+		(end -0.511 95 rtcorner)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm3:Line")
+		(start 138 -0.9978 lbcorner)
+		(end 138.5 0.0022 lbcorner)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm3:Line")
+		(start 138 -0.9978 lbcorner)
+		(end 138.5 -0.4978 lbcorner)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm3:Line")
+		(start 138 -0.9998 lbcorner)
+		(end 138.5 -0.9998 lbcorner)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm46:Line")
+		(start 77 18)
+		(end 77 0)
+		(linewidth 0.35)
+	)
+	(line
+		(name "segm49:Line")
+		(start 40.989 8.7522)
+		(end 41 0.0002)
+		(linewidth 0.35)
+	)
+	(tbtext "Dwg. By"
+		(name "text48:Text")
+		(pos 40.024 6.5)
+		(font
+			(linewidth 0.12)
+			(size 1.5 1.5)
+		)
+	)
+	(tbtext "${COMMENT2}"
+		(name "text57:Text")
+		(pos 39.989 2.7502)
+		(font
+			(linewidth 0.2)
+			(size 2.1 2.1)
+		)
+	)
+	(tbtext "License"
+		(name "text48:Text")
+		(pos 116.024 9.002)
+		(font
+			(linewidth 0.12)
+			(size 1.5 1.5)
+		)
+	)
+	(tbtext "${COMMENT5}"
+		(name "text57:Text")
+		(pos 115.989 6.752)
+		(font
+			(linewidth 0.2)
+			(size 2.1 2.1)
+		)
+		(justify top)
+	)
+	(tbtext "${COMMENT6}"
+		(name "text56:Text")
+		(pos 115.739 2.502)
+		(font
+			(linewidth 0.12)
+			(size 1.5 1.5)
+		)
+	)
+)

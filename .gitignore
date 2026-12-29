@@ -1,0 +1,8 @@
+production/
+.venv/
+*.kicad_prl
+*-backups/
+fp-info-cache
+~*.lck
+__pycache__/
+.DS_Store
